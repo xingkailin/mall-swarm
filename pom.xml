@@ -41,17 +41,17 @@
         <pagehelper-starter.version>2.1.0</pagehelper-starter.version>
         <pagehelper.version>6.1.0</pagehelper.version>
         <druid.version>1.2.9</druid.version>
-        <hutool.version>5.8.16</hutool.version>
+        <hutool.version>5.8.21</hutool.version>
         <mybatis-generator.version>1.4.2</mybatis-generator.version>
         <mybatis.version>3.5.14</mybatis.version>
         <mybatis-spring-boot-starter.version>3.0.3</mybatis-spring-boot-starter.version>
         <mysql-connector.version>8.0.29</mysql-connector.version>
-        <spring-data-commons.version>3.2.2</spring-data-commons.version>
+        <spring-data-commons.version>3.5.12</spring-data-commons.version>
         <aliyun-oss.version>2.5.0</aliyun-oss.version>
         <alipay-sdk.version>4.38.61.ALL</alipay-sdk.version>
         <logstash-logback.version>5.3</logstash-logback.version>
         <spring-boot-admin.version>3.2.2</spring-boot-admin.version>
-        <minio.version>8.4.5</minio.version>
+        <minio.version>8.6.0</minio.version>
         <knife4j.version>4.5.0</knife4j.version>
         <sa-token.version>1.37.0</sa-token.version>
         <mall-common.version>1.0-SNAPSHOT</mall-common.version>
